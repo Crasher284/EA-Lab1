@@ -1,0 +1,120 @@
+[GA] attempt 1/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1413.554452
+  step   100 | evals    3887/10000 ( 38.9%) | gen_best 279.211888 | best 279.211888
+  step   200 | evals    7615/10000 ( 76.2%) | gen_best 77.825895 | best 77.825895
+  step   263 | evals   10000/10000 (100.0%) | gen_best 6.721099 | best 6.721099
+  -> attempt 1: best=6.721099 evals=10000
+[GA] attempt 2/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=947.586186
+  step   100 | evals    3876/10000 ( 38.8%) | gen_best 296.294823 | best 296.294823
+  step   200 | evals    7607/10000 ( 76.1%) | gen_best 77.829478 | best 77.829478
+  step   264 | evals   10000/10000 (100.0%) | gen_best 7.160096 | best 7.160096
+  -> attempt 2: best=7.160096 evals=10000
+[GA] attempt 3/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=841.853549
+  step   100 | evals    3758/10000 ( 37.6%) | gen_best 264.667850 | best 264.667850
+  step   200 | evals    7560/10000 ( 75.6%) | gen_best 43.232648 | best 43.232648
+  step   265 | evals   10000/10000 (100.0%) | gen_best 6.542780 | best 6.542780
+  -> attempt 3: best=6.542780 evals=10000
+[GA] attempt 4/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=888.088936
+  step   100 | evals    3867/10000 ( 38.7%) | gen_best 177.881349 | best 177.881349
+  step   200 | evals    7637/10000 ( 76.4%) | gen_best 62.544109 | best 62.544109
+  step   264 | evals   10000/10000 (100.0%) | gen_best 3.720598 | best 3.720598
+  -> attempt 4: best=3.720598 evals=10000
+[GA] attempt 5/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1078.431216
+  step   100 | evals    3875/10000 ( 38.8%) | gen_best 490.341269 | best 490.341269
+  step   200 | evals    7645/10000 ( 76.5%) | gen_best 43.062451 | best 43.062451
+  step   263 | evals   10000/10000 (100.0%) | gen_best 4.016917 | best 4.016917
+  -> attempt 5: best=4.016917 evals=10000
+[GA] attempt 6/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=988.794495
+  step   100 | evals    3870/10000 ( 38.7%) | gen_best 452.933051 | best 452.933051
+  step   200 | evals    7621/10000 ( 76.2%) | gen_best 62.959097 | best 62.959097
+  step   264 | evals   10000/10000 (100.0%) | gen_best 3.631486 | best 3.631486
+  -> attempt 6: best=3.631486 evals=10000
+[GA] attempt 7/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=969.944445
+  step   100 | evals    3881/10000 ( 38.8%) | gen_best 409.657226 | best 409.657226
+  step   200 | evals    7614/10000 ( 76.1%) | gen_best 17.377093 | best 17.377093
+  step   265 | evals   10000/10000 (100.0%) | gen_best 3.298132 | best 3.298132
+  -> attempt 7: best=3.298132 evals=10000
+[GA] attempt 8/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=897.471213
+  step   100 | evals    3833/10000 ( 38.3%) | gen_best 561.453246 | best 561.453246
+  step   200 | evals    7584/10000 ( 75.8%) | gen_best 28.801258 | best 28.801258
+  step   263 | evals   10000/10000 (100.0%) | gen_best 2.792929 | best 2.792929
+  -> attempt 8: best=2.792929 evals=10000
+[GA] attempt 9/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1015.599276
+  step   100 | evals    3847/10000 ( 38.5%) | gen_best 406.296435 | best 406.296435
+  step   200 | evals    7591/10000 ( 75.9%) | gen_best 20.833270 | best 20.833270
+  step   265 | evals   10000/10000 (100.0%) | gen_best 4.214502 | best 4.214502
+  -> attempt 9: best=4.214502 evals=10000
+[GA] attempt 10/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1369.416608
+  step   100 | evals    3945/10000 ( 39.5%) | gen_best 584.716496 | best 584.716496
+  step   200 | evals    7715/10000 ( 77.2%) | gen_best 162.841035 | best 162.841035
+  step   262 | evals   10000/10000 (100.0%) | gen_best 3.518390 | best 3.518390
+  -> attempt 10: best=3.518390 evals=10000
+[GA] attempt 11/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=869.511261
+  step   100 | evals    3858/10000 ( 38.6%) | gen_best 463.583005 | best 463.583005
+  step   200 | evals    7567/10000 ( 75.7%) | gen_best 236.159519 | best 236.159519
+  step   265 | evals   10000/10000 (100.0%) | gen_best 4.213707 | best 4.213707
+  -> attempt 11: best=4.213707 evals=10000
+[GA] attempt 12/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1490.976255
+  step   100 | evals    3822/10000 ( 38.2%) | gen_best 431.279514 | best 431.279514
+  step   200 | evals    7530/10000 ( 75.3%) | gen_best 42.944591 | best 42.944591
+  step   266 | evals   10000/10000 (100.0%) | gen_best 4.771017 | best 4.771017
+  -> attempt 12: best=4.771017 evals=10000
+[GA] attempt 13/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=868.623709
+  step   100 | evals    3803/10000 ( 38.0%) | gen_best 243.902375 | best 243.902375
+  step   200 | evals    7585/10000 ( 75.8%) | gen_best 117.327474 | best 117.327474
+  step   264 | evals   10000/10000 (100.0%) | gen_best 9.076110 | best 9.076110
+  -> attempt 13: best=9.076110 evals=10000
+[GA] attempt 14/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1227.292211
+  step   100 | evals    3919/10000 ( 39.2%) | gen_best 241.449054 | best 241.449054
+  step   200 | evals    7630/10000 ( 76.3%) | gen_best 197.087066 | best 197.087066
+  step   264 | evals   10000/10000 (100.0%) | gen_best 11.546709 | best 11.546709
+  -> attempt 14: best=11.546709 evals=10000
+[GA] attempt 15/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1017.565643
+  step   100 | evals    3865/10000 ( 38.6%) | gen_best 444.160705 | best 444.160705
+  step   200 | evals    7658/10000 ( 76.6%) | gen_best 60.512155 | best 60.512155
+  step   264 | evals   10000/10000 (100.0%) | gen_best 2.617825 | best 2.617825
+  -> attempt 15: best=2.617825 evals=10000
+[GA] attempt 16/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1094.661795
+  step   100 | evals    3890/10000 ( 38.9%) | gen_best 195.265332 | best 195.265332
+  step   200 | evals    7632/10000 ( 76.3%) | gen_best 65.089467 | best 65.089467
+  step   264 | evals   10000/10000 (100.0%) | gen_best 2.305010 | best 2.305010
+  -> attempt 16: best=2.305010 evals=10000
+[GA] attempt 17/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1095.995195
+  step   100 | evals    3812/10000 ( 38.1%) | gen_best 69.079662 | best 69.079662
+  step   200 | evals    7532/10000 ( 75.3%) | gen_best 50.636877 | best 50.636877
+  step   265 | evals   10000/10000 (100.0%) | gen_best 3.557955 | best 3.557955
+  -> attempt 17: best=3.557955 evals=10000
+[GA] attempt 18/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1128.385216
+  step   100 | evals    3810/10000 ( 38.1%) | gen_best 357.897357 | best 357.897357
+  step   200 | evals    7557/10000 ( 75.6%) | gen_best 47.707392 | best 47.707392
+  step   267 | evals   10000/10000 (100.0%) | gen_best 4.078010 | best 4.078010
+  -> attempt 18: best=4.078010 evals=10000
+[GA] attempt 19/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=905.644643
+  step   100 | evals    3862/10000 ( 38.6%) | gen_best 436.955221 | best 436.955221
+  step   200 | evals    7619/10000 ( 76.2%) | gen_best 94.313189 | best 94.313189
+  step   264 | evals   10000/10000 (100.0%) | gen_best 9.073813 | best 9.073813
+  -> attempt 19: best=9.073813 evals=10000
+[GA] attempt 20/20 (size=100, budget=10000)
+  init: pop=100 evals=100 best=1141.602442
+  step   100 | evals    3807/10000 ( 38.1%) | gen_best 405.171068 | best 405.171068
+  step   200 | evals    7485/10000 ( 74.8%) | gen_best 151.537426 | best 151.537426
+  step   267 | evals   10000/10000 (100.0%) | gen_best 2.798336 | best 2.798336
+  -> attempt 20: best=2.798336 evals=10000

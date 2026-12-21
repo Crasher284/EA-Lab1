@@ -1,0 +1,23 @@
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --log logs\ga_baseline.log
+
+python Lab1.py random --limit 10000 --tries 20 --seed 42 --progress_every 100 --log logs\random_baseline.log
+
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 50  --p_min 0.25 --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_size50.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_size100.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 200 --p_min 0.25 --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_size200.log 
+
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.0  --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_pmin000.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_pmin025.log
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.5  --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_pmin050.log 
+
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.5  --beta_max 0.5 --beta_min 0.01 --log logs\ga_alpha050.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.5 --beta_min 0.01 --log logs\ga_alpha075.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 1.0  --beta_max 0.5 --beta_min 0.01 --log logs\ga_alpha100.log 
+
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.3  --beta_min 0.01 --log logs\ga_beta030.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.5  --beta_min 0.01 --log logs\ga_beta050.log 
+python Lab1.py ga --budget 10000 --tries 20 --seed 42 --progress_every 100 --size 100 --p_min 0.25 --alpha 0.75 --beta_max 0.95 --beta_min 0.01 --log logs\ga_beta095.log 
+
+python Lab1.py ga --budget 50000 --tries 20 --seed 42 --progress_every 100 --log logs\ga_limit50000.log
+
+python Lab1.py random --limit 50000 --tries 20 --seed 42 --progress_every 0 --log logs\random_limit50000.log
